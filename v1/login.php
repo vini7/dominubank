@@ -76,7 +76,7 @@ unset($_SESSION['login_message']);
             <p>Hyni për të parë llogaritë, kartat dhe transfertat tuaja.</p>
             <ul>
                 <li>Mos e ndani kurrë fjalëkalimin me askënd.</li>
-                <li>Kontrolloni adresën dhe drynin në browser.</li>
+                <li>Kontrolloni adresën dhe certifikatën në browser.</li>
                 <li>Dilni nga llogaria kur mbaroni.</li>
             </ul>
         </div>
