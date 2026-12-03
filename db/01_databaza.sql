@@ -1,7 +1,6 @@
 -- =====================================================================
--- DominuBank – databaza e trajnimit (Pjesa B, hapi 1)
+-- DominuBank – databaza e trajnimit
 -- Ekzekutohet si root i MySQL:   sudo mysql < db/01_databaza.sql
--- Studentët i shkruajnë këto komanda me dorë gjatë orës.
 -- Ky skedar shërben vetëm për ata që ngelen pas ose duan të rinisin nga e para.
 -- =====================================================================
 
