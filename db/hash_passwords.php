@@ -1,6 +1,6 @@
 <?php
 // =====================================================================
-// DominuBank – kthimi i fjalëkalimeve në hash (Pjesa B, para v3)
+// DominuBank – kthimi i fjalëkalimeve në hash
 // Ekzekutohet NGA TERMINALI, jo nga browser-i:
 //
 //     php db/hash_passwords.php
